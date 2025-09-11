@@ -1,12 +1,37 @@
-## Hi there 👋
+# תכנות מונחה עצמים (OOP)
 
-<!--
+ברוכים הבאים לארגון זה, המוקדש לתרגילים, פרויקטים וחומרים בקורס **תכנות מונחה עצמים**.  
+הארגון מרכז את כל המטלות בצורה מסודרת, כדי לאפשר גישה נוחה, אחידה וברורה לכל פרויקט.
 
-**Here are some ideas to get you started:**
+---
 
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+## מבנה הארגון
+בארגון תמצאו ריפוזיטוריז (Repositories) המייצגים תרגילים שונים מתוך הקורס:  
+
+- **תרגיל 1** – [קישור לריפו](https://github.com/OOP-dan/ex1)  
+- **תרגיל 2** – [קישור לריפו](https://github.com/OOP-dan/ex2)   
+- **תרגיל 3** – [קישור לריפו](https://github.com/OOP-dan/ex3)   
+
+---
+
+## מטרות הארגון
+- יצירת סדר ונגישות בכל המטלות.  
+- שמירה על עבודה נקייה ומופרדת לכל תרגיל.  
+- התנסות אמיתית בשימוש ב־GitHub ככלי עבודה מקצועי בתעשייה.  
+
+---
+
+## שימוש
+1. כל תרגיל נמצא בריפוזיטורי נפרד.  
+2. ניתן לשכפל (clone) כל תרגיל לצורך עבודה מקומית.  
+3. הקוד מאורגן לפי ההנחיות של הקורס.  
+
+---
+
+## הערה חשובה
+כל הריפוזיטוריז בארגון מוגדרים **פרטיים**.  
+אין לעשות שימוש בקוד, בהעתקה או בהפצה ללא הרשאה מפורשת.  
+
+---
+
+© 2025 דן בן חנוך
